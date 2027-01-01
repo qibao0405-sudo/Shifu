@@ -1,24 +1,32 @@
-拾福红包 V4.1 · 福猫版 · 仅 BSC 主网（链 ID 56）
+拾福红包 V5.0 · Kitty 主题简洁版 · 仅 BSC 主网（链 ID 56）
 
-本次只更新网站，原 V4 红包合约和代付服务不变，无需重新部署合约或迁移资产。
+本次新增玩法需要 V5 新合约。升级网页不会修改旧合约、迁移资产、代币授权或旧红包。请勿把钱直接转到任何红包合约。
+• 发红包 → 选择指定好友或公开抢领 → 填写名单或份数 → 普通均分 / 拼手气。可以同时勾选「口令红包」、填写「链上祝福语」，三项可自由组合。
+• 拼手气至少两份，总额按最小单位计须超过份数。每份至少 1 个最小单位，最后一份领走余款，实际所得以区块确认后的金额为准。金额可能相同，也可能低于手续费。使用链上伪随机，不是可验证随机数服务，出块和选择性执行可能影响结果；仅适合小额娱乐，不适用于高价值或要求严格公平的抽奖。
+• 口令默认随机生成，也可自行设置 10–64 个字符，区分大小写，不含空格，不可纯数字，至少 5 种不同字符。优先使用随机口令，常用词或短语有被离线猜中的风险。请勿复用其他密码。绝不要输入钱包密码、助记词或私钥。复制会更新系统剪贴板。
+• 提交前先复制保存口令，再将红包码 / 链接与口令分开私发。收件人打开红包后，在「领取口令」输入该口令。口令不代替红包码，不存在云端找回功能；遗失时发包人可等到期后手动退款，不需要口令。普通口令抢领不限制人数身份，同一个人可以使用多个地址；只给特定朋友请同时指定名单。
+• 口令需要支持 Web Crypto 的 HTTPS 浏览器。本机使用随机盐和 PBKDF2-SHA256（600000 轮）生成此包的验证身份。链上保存验证地址和盐，领取提交绑定链、红包合约、编号及收款地址的签名凭证，而不是口令明文。网页不将口令保存到本地记录、分享链接、代付请求或交易参数。只在可信站点输入领取口令。
+• 祝福语上限 120 个 UTF-8 字节，约 40 个汉字或 30 个常见表情。文字写入交易、合约和 GiftConfigured 事件，任何人都可查看，领完或退款后仍保留。不要填写口令、个人资料或其他敏感信息。
+
+原有功能
 • 保留自定义代币。名称、余额和地址能读取，不代表该币可靠。发币方若更改转账规则，可能无法领取或退款；网页提醒不能解除限制。
-• 确认时请核对好友完整地址、自己的地址标记、人数和金额。公开红包不需要拿到链接也能领。代付次数不足时须另行确认，次数不是预留给本包的。
+• 确认时请核对好友完整地址、自己的地址标记、人数和金额。无口令的公开红包不需要拿到链接也能领。代付次数不足时须另行确认，次数不是预留给本包的。
 • 代币发出后可在红包详情核对剩余授权；撤销需在钱包单独确认并支付手续费。不会自动撤销。
 • 「我的红包」按钱包在本机保存记录，不再截断为最近 20 个。点击「待退款」可核实本机发包记录，点击具体红包后才能手动退款。倒计时仅供参考，到期只刷新状态。
 • 更换设备或记录遗失时，连接原发包钱包，在「我的红包」用成功发包的交易编号或原红包码逐笔找回。不会更换发包合约，不恢复遗失的代付凭证，请自行保留完整代付链接。网络不支持查询历史时，部分已结束的红包可能无法区分领完和退款，请核对交易记录。
 
 使用与升级
-• 用支持 DApp 的钱包浏览器打开。首次发包可部署一次 V4，或载入本站相同字节码的 V4 合约。领取不用部署。页面不会索取私钥或助记词。
-• 已有 V3 合约仍可发 BNB，旧 BNB3:56: 红包仍可领取、退款。代币必须用 V4，不能直接转到旧合约。切换前请保存旧地址；切换不会迁移资产。V4 红包码以 SF4:56: 开头，请分享本版网址。
+• 用支持 DApp 的钱包浏览器打开。首次发包可部署一次 V5，或载入相同字节码的 V5 合约。已有 V3 / V4 的用户可在发红包页选择「部署 V5 · 开启新玩法」，成功后切换为新发包地址。部署需单独确认，支付 BNB 手续费，不会发出红包。领取不用部署。页面不会索取钱包私钥或助记词。
+• 旧 V3 合约可继续发 BNB，V4 可继续发 BNB 和标准代币。V3 / V4 仍能均分、领取、退款，不能为已有红包追加新玩法。切换前请保存旧地址、核对剩余授权。红包码依次为 BNB3:56:、SF4:56:、SF5:56:，新码请使用 V5 网页打开。
 • 在发红包页选择 BNB、USDT、USDC，或输入其他 BSC 代币的合约地址并点“读取代币”。请核对完整地址和小数位；自定义币种和名称未经认证，不保证价值。只支持 0–36 位小数、转账金额固定的标准 BEP-20。转账税、变基、黑名单、暂停和可变规则可能导致交易失败或无法取回，请勿使用这类代币。
 • USDT：0x55d398326f99059fF775485246999027B3197955（18 位）；USDC：0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d（Binance-Peg，18 位）。地址资料：https://github.com/trustwallet/assets/tree/master/blockchains/smartchain/assets
 • 代币授权与发包分别核对。额度不足且非零时先撤销旧额度；新授权仅限本次红包总额。授权确认后再点“核对发包”，不自动转账。放弃发包可撤销剩余额度。手动变更红包合约前请检查旧额度。领取、退款及签名代付不需要代币授权。
-• 发包和授权均由发起人用 BNB 支付手续费。每地址限领一次，剩余金额除以剩余份数向下取整，尾差留在后续份额。到期未领余额由发起人主动退款。公开红包可能被机器人领走。不要直接向合约转币。
+• 发包和授权均由发起人用 BNB 支付手续费。每地址限领一次，均分按剩余金额除以剩余份数向下取整，尾差留在后续份额。到期未领余额由发起人主动退款。公开红包可能被机器人领走。不要直接向合约转币。
 
 部署与代付
-• 仅将 index.html、_worker.js、LICENSE 和 NOTICE.txt 放在站点包根目录部署到 Cloudflare Pages。不要上传整个源码仓库作为网站。本机打开 HTML 只能预览，代付需要自己的 HTTPS 站点。上线时建议沿用原域名，避免丢失浏览器中保存的地址和待查记录。
-• 只用新版时 TARGET=56:V4合约地址:创建人地址；兼顾旧包时保留原 V3 TARGET，另设 TARGET_V4=56:V4合约地址:创建人地址。两者共用独立代付钱包和次数上限。GAS_KEY 仅设置为 Pages 生产环境加密变量，不要写入网站。可选 RPC_URL 必须为 BSC 主网 HTTPS 节点。修改后重新部署，先查询代付状态。
-• 仅创建人自己的指定好友红包可开启代付。发出后再签 SponsorPacket。代付只处理领取/退款，受余额、次数、Gas 和时间限制，不保证成功；不会自动切换自费。V4 签名域为 Shifu 4，V3 仍为 Shifu BNB 3。
+• 把此站点 ZIP 直接部署到 Cloudflare Pages，保留根目录 index.html 与 _worker.js。本机打开 HTML 只能预览，代付需要自己的 HTTPS 站点。上线时建议沿用原域名，避免丢失浏览器中保存的地址和待查记录。
+• 不开代付不必设置环境变量。开启 V5 代付时，新增 TARGET_V5=56:V5合约地址:创建人地址（可在「我的代付设置」复制）。保留旧版 TARGET、TARGET_V4 不变。旧 V4 仍允许未设置 TARGET_V4 时沿用 TARGET。三代共用独立代付钱包和次数上限。GAS_KEY 仅设置为 Pages 生产环境加密变量，不要写入网站。可选 RPC_URL 必须为 BSC 主网 HTTPS 节点。修改后重新部署，先查询代付状态。
+• 仅创建人自己的指定好友红包可开启代付，可叠加拼手气和口令。发出后再签 SponsorPacket。代付只处理领取/退款，受余额、次数、Gas 和时间限制，不保证成功；不会自动切换自费。V5 签名域为 Shifu 5，V4 为 Shifu 4，V3 仍为 Shifu BNB 3。添加验证可能使部分代币领取超过代付上限。
 • 主网使用真实资产，交易不可撤销。合约未经独立审计，请在上线前独立复核并先小额验证。出现待查交易请先核实钱包记录，切勿重复发送。
 
 合约依赖：OpenZeppelin Contracts 5.4.0
@@ -46,8 +54,10 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-本分发版说明 · Shifu v4.1.0
-来自拾福 V4.1 双模式简洁版，保留原网页脚本与打包后的代付服务。V4 合约源码及标准编译输入来自同一项目的 V4 合约资料，V3 仅用于兼容。本版新增福猫、站点及领取图标和装饰图形，归入自有部分许可。请同时保留 LICENSE。原站界面参考 Kitty Network（https://kitty.fo/），该品牌和原插画等权利归原权利人，本版不附原品牌素材。未使用原包的地区标记。商标不在本项目 MIT 许可范围内。
+本分发版说明 · Shifu v5.0.0 · Kitty 主题
+页面与 Pages Worker 逐字节取自拾福 V5.0 Kitty 主题简洁版。页面已内嵌字体与图形，无需额外的素材目录。仓库的 kitty.svg 是内嵌主插图的副本。仅改此文件不改变网页。旧版的 fortune.svg 不用于本版页面。
+主题参考 Kitty Network（https://kitty.fo/）。插画、图标、商标及品牌等归原权利人所有，不随本项目的 MIT 许可再授权，公开使用前请确认授权。本项目不代表相关品牌方。保留 LICENSE 和本声明。
+仅将 index.html、_worker.js、NOTICE.txt 和 LICENSE 放入站点根目录，不能把 GitHub 的更新压缩包作为网站包。
 
 第三方组件 · Third-party notices
 OpenZeppelin Contracts 5.4.0：见上。Lora 字体：SIL OFL 1.1，见下及网页内嵌声明。
@@ -326,3 +336,27 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+flag-icons — https://github.com/lipis/flag-icons
+The MIT License (MIT)
+
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
