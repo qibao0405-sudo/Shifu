@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" width="600" height="760" role="img" aria-labelledby="t">
+  <title id="t">拾福 · 抱着红包的三花猫</title>
+  <defs>
+    <linearGradient id="fur" x2="0.25" y2="1"><stop stop-color="#fffefa"/><stop offset="1" stop-color="#ffebd3"/></linearGradient>
+    <linearGradient id="red" x2="0.2" y2="1"><stop stop-color="#ff6a58"/><stop offset="1" stop-color="#cb2147"/></linearGradient>
+    <linearGradient id="gold" x2="0.3" y2="1"><stop stop-color="#fff3ae"/><stop offset="1" stop-color="#ffb640"/></linearGradient>
+    <path id="head" d="M101 230 Q82 131 115 73 Q131 43 225 129 Q288 113 358 128 Q450 51 470 82 Q498 136 476 234 C558 390 414 440 288 440 C135 440 29 360 101 230Z"/>
+    <clipPath id="face"><use href="#head"/></clipPath>
+    <g id="coin" stroke-linejoin="round" stroke-width="6"><circle r="33" fill="url(#gold)" stroke="#ac5a37"/><circle r="24" fill="none" stroke="#e69137" stroke-width="3"/><rect x="-9" y="-9" width="18" height="18" rx="3" fill="#fff8db" stroke="#ce7833" transform="rotate(45)"/></g>
+  </defs>
+  <ellipse cx="299" cy="698" rx="207" ry="23" fill="#a07ecb" opacity=".24"/>
+  <use href="#coin" transform="translate(64 467) rotate(-20) scale(.75)"/>
+  <use href="#coin" transform="translate(515 182) rotate(22) scale(.98)"/>
+  <g fill="#ffbb49"><path d="M298 19 Q300 56 331 59 Q304 65 298 99 Q293 64 264 59 Q293 56 298 19"/><path d="M65 123 Q67 147 87 149 Q68 153 65 176 Q61 153 43 149 Q62 145 65 123"/></g>
+  <g stroke="#46304d" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M395 616 Q515 628 502 527 C492 469 571 468 570 531 C574 649 490 705 391 679Z" fill="#f8a74f"/>
+    <path d="M504 555 Q537 544 567 558 M477 601 Q508 613 516 647" fill="none" stroke-width="16"/>
+    <path d="M166 371 C107 435 76 585 139 657 Q289 705 448 661 C493 577 463 446 397 372Z" fill="url(#fur)"/>
+    <path d="M126 673 C126 599 233 604 251 665 Q258 697 196 697 Q124 698 126 673Z M337 666 C350 607 460 602 463 668 Q468 696 399 696 Q329 696 337 666Z" fill="#fff9ec"/>
+    <path d="M163 671l-2 19 M193 672l-1 21 M393 672l1 21 M423 670l2 20" fill="none" stroke-width="6"/>
+    <path d="M145 387 Q299 442 434 383 L427 426 Q294 489 150 428Z" fill="#8865ba"/>
+    <use href="#head" fill="url(#fur)"/>
+    <g clip-path="url(#face)" stroke="none">
+      <path fill="#faab51" d="M23 6H286 C301 195 176 262 32 263Z"/>
+      <path fill="#615269" d="M314 10H555V256 C407 271 324 198 314 10Z"/>
+      <path fill="#ffdb93" d="M191 112 Q225 139 216 171 Q168 146 178 105Z"/>
+    </g>
+    <use href="#head" fill="none"/>
+    <path d="M123 182 Q118 148 132 110 L181 155Z M401 155 L449 111 Q463 146 454 182Z" fill="#ff9999" stroke-width="6"/>
+    <path d="M94 291l-59-12 M94 316l-65 11 M479 291l62-15 M481 315l65 10" fill="none" stroke-width="7"/>
+    <g stroke="none"><ellipse cx="159" cy="322" rx="35" ry="17" fill="#ffad9b"/><ellipse cx="413" cy="322" rx="35" ry="17" fill="#ffad9b"/><ellipse cx="205" cy="280" rx="18" ry="27" fill="#46304d"/><circle cx="210" cy="271" r="7" fill="white"/></g>
+    <path d="M345 286 Q365 250 394 280" fill="none" stroke-width="13"/>
+    <path d="M263 331 Q288 391 313 331Z" fill="#ff8789" stroke-width="7"/>
+    <path d="M239 323 Q262 349 287 316 Q310 349 336 323" fill="#fff1dd" stroke-width="8"/>
+    <path d="M275 304 Q288 298 299 304 L287 317Z" fill="#d45160" stroke-width="5"/>
+    <use href="#coin" transform="translate(293 446) scale(.82)"/>
+    <g transform="rotate(-8 290 555)">
+      <rect x="151" y="475" width="278" height="177" rx="24" fill="url(#red)"/>
+      <path d="M153 501 Q289 616 427 501" fill="#ff8967" stroke="#ae2d41" stroke-width="6"/>
+      <circle cx="290" cy="562" r="43" fill="url(#gold)" stroke="#c64733" stroke-width="5"/>
+      <path d="M270 559l19-19 20 19-20 22Z" fill="#ffed99" stroke="#d1513c" stroke-width="6"/>
+    </g>
+    <path d="M130 465 C75 509 102 588 170 586 C220 585 216 511 165 510" fill="#fff6e6"/>
+    <path d="M443 466 C496 522 469 583 401 570 C355 558 369 494 418 500" fill="#fff6e6"/>
+    <path d="M182 555l18-4 M180 535l14-6 M395 541l-17-5 M402 524l-17-7" fill="none" stroke-width="6"/>
+  </g>
+</svg>
