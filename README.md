@@ -1,6 +1,11 @@
 <div align="center">
   <img src="./kitty.svg" width="146" alt="拾福 Kitty 主题插画">
   <h1>拾福 · Shifu</h1>
+  <p>
+  <a href="https://qibaoy.us.ci/">
+    <img src="https://img.shields.io/badge/🧧_立即体验拾福-FF69B4?style=for-the-badge" alt="立即体验拾福">
+  </a>
+</p>
   <p>Kitty 主题 · 用 BNB 或代币发红包，选拼手气、设口令，写下链上祝福。</p>
   <p><a href="https://github.com/qibao0405-sudo/Shifu">qibao0405-sudo / Shifu</a></p>
   <p><img alt="v5.0.1" src="https://img.shields.io/badge/v5.0.1-665198"> <img alt="BSC 主网 · 56" src="https://img.shields.io/badge/BSC-mainnet%2056-F3BA2F"> <img alt="Solidity 0.8.26" src="https://img.shields.io/badge/Solidity-0.8.26-394153"></p>
