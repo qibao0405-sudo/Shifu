@@ -3,16 +3,18 @@
   <h1>拾福 · Shifu</h1>
   <p>Kitty 主题 · 用 BNB 或代币发红包，选拼手气、设口令，写下链上祝福。</p>
   <p><a href="https://github.com/qibao0405-sudo/Shifu">qibao0405-sudo / Shifu</a></p>
-  <p><img alt="v5.0.0" src="https://img.shields.io/badge/v5.0.0-665198"> <img alt="BSC 主网 · 56" src="https://img.shields.io/badge/BSC-mainnet%2056-F3BA2F"> <img alt="Solidity 0.8.26" src="https://img.shields.io/badge/Solidity-0.8.26-394153"></p>
+  <p><img alt="v5.0.1" src="https://img.shields.io/badge/v5.0.1-665198"> <img alt="BSC 主网 · 56" src="https://img.shields.io/badge/BSC-mainnet%2056-F3BA2F"> <img alt="Solidity 0.8.26" src="https://img.shields.io/badge/Solidity-0.8.26-394153"></p>
   <p><b>简体中文</b> · <a href="README_EN.md">English</a> · <a href="DEPLOY.md">部署与复核</a> · <a href="SECURITY.md">安全说明</a> · <a href="CHANGELOG.md">版本记录</a></p>
 </div>
 
 > [!WARNING]
 > 仅适用于 **BSC 主网（链 ID 56）**。合约未经独立安全审计。主网操作涉及真实资产，不能撤销。不要把币直接转到红包合约，也不要向网页或他人提供私钥、助记词。
 
-## 从 V4.1 更新
+## 从 V5.0 更新
 
-https://qibaoy.us.ci/
+本次只更新网页和说明，不必重新部署原 V5 合约。代付显示共享余量，签名不保证成功；红包过期或领完后收起分享。连接后先核实本机最近最多 12 个待核实的发包记录；去「我的红包」点「刷新待退款」核实全部。没有自动退款或自动转为自费。
+
+## 从 V4.1 更新
 
 保留原网址、原合约地址、红包码和完整代付凭证。更新网站不会升级合约，不会迁移余额或撤销代币授权。旧红包仍按原来的合约领取，过期后由发包人手动退款。
 

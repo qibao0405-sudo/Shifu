@@ -1,12 +1,16 @@
 <div align="center">
   <img src="./kitty.svg" width="130" alt="Shifu Kitty theme illustration">
   <h1>Shifu · 拾福</h1>
-  <p>v5.0.0 · Kitty theme · BNB and token red envelopes on BNB Smart Chain.</p>
+  <p>v5.0.1 · Kitty theme · BNB and token red envelopes on BNB Smart Chain.</p>
   <p><a href="README.md">简体中文</a> · <b>English</b> · <a href="DEPLOY.md">Deployment</a> · <a href="SECURITY.md">Security</a></p>
 </div>
 
 > [!WARNING]
 > BSC **mainnet only** (chain ID 56). Real assets, irreversible transactions. No independent security audit. Never send tokens directly to a packet contract or give the site a seed phrase or private key.
+
+## Updating from V5.0
+
+Update the site only; no contract redeployment is required. Sponsorship is shared, not reserved. Closed packets no longer invite sharing. On connection, up to 12 recent outstanding local records are checked read-only. Refresh the refund list for a full check. Partial results are labeled. No automatic refunds or fallback payments.
 
 ## What a packet does
 
